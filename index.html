@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,104 +6,259 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#060911">
   <meta name="description" content="Ritesh Alone — Electronics and Telecommunication Engineering, Java Fullstack, projects and social links.">
+
   <title>Ritesh Alone | Links & Live Projects</title>
+
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body data-theme="cyan">
+
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow" aria-hidden="true"></div>
 
   <main class="ig-card">
+
+    <!-- HEADER -->
     <header class="top-bar">
+
       <div class="brand-logo" title="Ritesh Alone">
-        <div class="logo-emblem"><i class="fas fa-microchip" aria-hidden="true"></i><span>Mr. Alone</span></div>
+        <div class="logo-emblem">
+          <i class="fas fa-microchip" aria-hidden="true"></i>
+          <span>Mr. Alone</span>
+        </div>
         <span class="live-dot" title="Online"></span>
       </div>
+
       <div class="top-actions">
+
         <div class="theme-pills" aria-label="Theme switcher">
-          <button class="t-dot cyan active" onclick="setTheme('cyan', this)" aria-label="Cyan theme" title="Cyan"></button>
-          <button class="t-dot emerald" onclick="setTheme('emerald', this)" aria-label="Emerald theme" title="Emerald"></button>
-          <button class="t-dot purple" onclick="setTheme('purple', this)" aria-label="Purple theme" title="Purple"></button>
+          <button class="t-dot cyan active" onclick="setTheme('cyan', this)" aria-label="Cyan theme"></button>
+          <button class="t-dot emerald" onclick="setTheme('emerald', this)" aria-label="Emerald theme"></button>
+          <button class="t-dot purple" onclick="setTheme('purple', this)" aria-label="Purple theme"></button>
         </div>
-        <button class="circle-btn" onclick="toggleQR()" aria-label="Show QR code" title="Show QR code"><i class="fas fa-qrcode"></i></button>
-        <button class="circle-btn" onclick="copyLink()" aria-label="Copy page link" title="Copy page link"><i class="fas fa-link" id="copy-icon"></i></button>
+
+        <button class="circle-btn" onclick="toggleQR()" aria-label="Show QR code">
+          <i class="fas fa-qrcode"></i>
+        </button>
+
+        <button class="circle-btn" onclick="copyLink()" aria-label="Copy page link">
+          <i class="fas fa-link" id="copy-icon"></i>
+        </button>
+
       </div>
     </header>
 
+    <!-- PROFILE -->
     <section class="profile-hero">
+
       <div class="avatar-wrap">
         <div class="spin-border"></div>
-        <img src="IMG_20261201_02061137.jpeg" alt="Ritesh Alone" class="avatar"
-             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+
+        <img
+          src="IMG_20261201_02061137.jpeg"
+          alt="Ritesh Alone"
+          class="avatar"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+        >
+
         <div class="avatar-fallback" aria-hidden="true">RA</div>
-        <span class="verified-tag" title="Developer"><i class="fas fa-bolt"></i></span>
+
+        <span class="verified-tag">
+          <i class="fas fa-bolt"></i>
+        </span>
       </div>
+
       <h1>Ritesh Alone</h1>
+
       <div class="bio-box">
-        <p class="bio-role">|| ⚡ Electronics and Telecommunication Engineer ⚡ ||</p>
-        <p>*************************************************</p>
-        <p class="bio-role">|| 💻 Java Fullstack Developer 💻 ||</p>
-        <p>*************************************************</p>
+
+        <p class="bio-role">
+          || ⚡ Electronics and Telecommunication Engineer ⚡ ||
+        </p>
+
+        <p class="bio-separator">*************************************************</p>
+
+        <p class="bio-role">
+          || 💻 Java Fullstack Developer 💻 ||
+        </p>
+
+        <p class="bio-separator">*************************************************</p>
 
         <p class="bio-motto">Circuits • Code • Innovation</p>
         <p class="bio-cta">Check out my links 👇</p>
+
       </div>
     </section>
 
+    <!-- SOCIALS / PROJECTS TABS -->
     <div class="segment-control" role="tablist" aria-label="Profile sections">
+
       <div class="segment-slider" id="seg-slider"></div>
-      <button class="seg-btn active" role="tab" aria-selected="true" aria-controls="view-links"
-              onclick="switchView('links', 0, this)">Socials</button>
-      <button class="seg-btn" role="tab" aria-selected="false" aria-controls="view-projects"
-              onclick="switchView('projects', 1, this)">Projects <span class="live-pill" id="repo-badge">…</span></button>
+
+      <button
+        class="seg-btn active"
+        role="tab"
+        aria-selected="true"
+        aria-controls="view-links"
+        onclick="switchView('links', 0, this)"
+      >
+        Socials
+      </button>
+
+      <button
+        class="seg-btn"
+        role="tab"
+        aria-selected="false"
+        aria-controls="view-projects"
+        onclick="switchView('projects', 1, this)"
+      >
+        Projects
+        <span class="live-pill" id="repo-badge">…</span>
+      </button>
+
     </div>
 
+    <!-- SOCIAL LINKS -->
     <section id="view-links" class="view-pane active" role="tabpanel">
+
       <div class="links-stack">
-        <a href="https://www.linkedin.com/in/ritesh-alone-a98218317/" target="_blank" rel="noopener noreferrer" class="social-tile linkedin">
-          <div class="tile-left"><span class="s-icon"><i class="fab fa-linkedin-in"></i></span><div class="s-text"><strong>LinkedIn</strong><small>in/ritesh-alone-a98218317</small></div></div>
+
+        <a href="https://www.linkedin.com/in/ritesh-alone-a98218317/"
+           target="_blank" rel="noopener noreferrer"
+           class="social-tile linkedin">
+
+          <div class="tile-left">
+            <span class="s-icon"><i class="fab fa-linkedin-in"></i></span>
+
+            <div class="s-text">
+              <strong>LinkedIn</strong>
+              <small>in/ritesh-alone-a98218317</small>
+            </div>
+          </div>
+
           <i class="fas fa-arrow-up-right-from-square ext-icon"></i>
         </a>
-        <a href="https://github.com/riteshalone01" target="_blank" rel="noopener noreferrer" class="social-tile github">
-          <div class="tile-left"><span class="s-icon"><i class="fab fa-github"></i></span><div class="s-text"><strong>GitHub</strong><small>@riteshalone01</small></div></div>
+
+        <a href="https://github.com/riteshalone01"
+           target="_blank" rel="noopener noreferrer"
+           class="social-tile github">
+
+          <div class="tile-left">
+            <span class="s-icon"><i class="fab fa-github"></i></span>
+
+            <div class="s-text">
+              <strong>GitHub</strong>
+              <small>@riteshalone01</small>
+            </div>
+          </div>
+
           <i class="fas fa-arrow-up-right-from-square ext-icon"></i>
         </a>
-        <a href="https://www.instagram.com/ritesh_alone_04/" target="_blank" rel="noopener noreferrer" class="social-tile instagram">
-          <div class="tile-left"><span class="s-icon"><i class="fab fa-instagram"></i></span><div class="s-text"><strong>Instagram</strong><small>@ritesh_alone_04</small></div></div>
+
+        <a href="https://www.instagram.com/ritesh_alone_04/"
+           target="_blank" rel="noopener noreferrer"
+           class="social-tile instagram">
+
+          <div class="tile-left">
+            <span class="s-icon"><i class="fab fa-instagram"></i></span>
+
+            <div class="s-text">
+              <strong>Instagram</strong>
+              <small>@ritesh_alone_04</small>
+            </div>
+          </div>
+
           <i class="fas fa-arrow-up-right-from-square ext-icon"></i>
         </a>
-        <a href="https://x.com/RiteshAlone_" target="_blank" rel="noopener noreferrer" class="social-tile twitter">
-          <div class="tile-left"><span class="s-icon"><i class="fa-brands fa-x-twitter"></i></span><div class="s-text"><strong>X (Twitter)</strong><small>@RiteshAlone_</small></div></div>
+
+        <a href="https://x.com/RiteshAlone_"
+           target="_blank" rel="noopener noreferrer"
+           class="social-tile twitter">
+
+          <div class="tile-left">
+            <span class="s-icon"><i class="fa-brands fa-x-twitter"></i></span>
+
+            <div class="s-text">
+              <strong>X (Twitter)</strong>
+              <small>@RiteshAlone_</small>
+            </div>
+          </div>
+
           <i class="fas fa-arrow-up-right-from-square ext-icon"></i>
         </a>
-        <a href="https://www.facebook.com/ritesh.alon.913597" target="_blank" rel="noopener noreferrer" class="social-tile facebook">
-          <div class="tile-left"><span class="s-icon"><i class="fab fa-facebook-f"></i></span><div class="s-text"><strong>Facebook</strong><small>ritesh.alon.913597</small></div></div>
+
+        <a href="https://www.facebook.com/ritesh.alon.913597"
+           target="_blank" rel="noopener noreferrer"
+           class="social-tile facebook">
+
+          <div class="tile-left">
+            <span class="s-icon"><i class="fab fa-facebook-f"></i></span>
+
+            <div class="s-text">
+              <strong>Facebook</strong>
+              <small>ritesh.alon.913597</small>
+            </div>
+          </div>
+
           <i class="fas fa-arrow-up-right-from-square ext-icon"></i>
         </a>
+
       </div>
     </section>
 
-    <section id="view-projects" class="view-pane" role="tabpanel" aria-label="GitHub projects">
+    <!-- GITHUB PROJECTS -->
+    <section id="view-projects" class="view-pane"
+             role="tabpanel" aria-label="GitHub projects">
+
       <div class="projects-scroll-box" id="live-projects">
-        <div class="loading-state"><i class="fas fa-circle-notch fa-spin"></i> Loading GitHub repositories…</div>
+
+        <div class="loading-state">
+          <i class="fas fa-circle-notch fa-spin"></i>
+          Loading GitHub repositories…
+        </div>
+
       </div>
     </section>
 
-    <footer class="ig-footer"><span><i class="fas fa-code"></i> Built by Ritesh Alone</span></footer>
-    <div id="toast" class="toast" role="status" aria-live="polite">Link copied!</div>
+    <!-- FOOTER -->
+    <footer class="ig-footer">
+      <span><i class="fas fa-code"></i> Built by Ritesh Alone</span>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+      Link copied!
+    </div>
+
   </main>
 
-  <div id="qr-modal" class="qr-overlay" aria-hidden="true" onclick="toggleQR()">
-    <div class="qr-card" role="dialog" aria-modal="true" aria-labelledby="qr-title" onclick="event.stopPropagation()">
-      <button class="qr-close" onclick="toggleQR()" aria-label="Close QR code"><i class="fas fa-xmark"></i></button>
+  <!-- QR MODAL -->
+  <div id="qr-modal" class="qr-overlay"
+       aria-hidden="true" onclick="toggleQR()">
+
+    <div class="qr-card" role="dialog" aria-modal="true"
+         aria-labelledby="qr-title"
+         onclick="event.stopPropagation()">
+
+      <button class="qr-close" onclick="toggleQR()" aria-label="Close QR code">
+        <i class="fas fa-xmark"></i>
+      </button>
+
       <p class="qr-label">SCAN TO OPEN</p>
+
       <h3 id="qr-title">Ritesh Alone</h3>
-      <div class="qr-img-box"><img id="qr-image" alt="QR code for this profile page"></div>
+
+      <div class="qr-img-box">
+        <img id="qr-image" alt="QR code for this profile page">
+      </div>
+
       <span class="qr-url" id="qr-url">riteshalone01.github.io</span>
+
     </div>
   </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
